@@ -70,6 +70,27 @@
 #   [10] Python 3 Documentation, модули string и os.path:
 #       https://docs.python.org/3/library/string.html
 #       https://docs.python.org/3/library/os.path.html
+#   [11] T-norm // Wikipedia, the free encyclopedia:
+#       https://en.wikipedia.org/wiki/T-norm
+#       (свойства t-нормы; остаточная импликация (резидуум) t-нормы;
+#       стандартная импликация Лукасевича 1 - x + y при x > y)
+#   [12] Sedgewick R., Wayne K. Algorithms. - 4th ed. - Addison-Wesley, 2011.
+#       (упражнение 1.3.4, Parentheses.java: проверка баланса скобок стеком)
+#   [13] Python 3 Documentation, Built-in Functions (встроенные функции:
+#       enumerate, max, min, sorted, open, input, print, len, int):
+#       https://docs.python.org/3/library/functions.html
+#   [14] Python 3 Documentation, Built-in Types, методы строк (str.strip,
+#       split, startswith, endswith, isalpha, isdigit, join, lower и др.):
+#       https://docs.python.org/3/library/stdtypes.html#string-methods
+#   [15] Python 3 Documentation, Errors and Exceptions (исключения,
+#       try/except, пользовательские классы исключений):
+#       https://docs.python.org/3/tutorial/errors.html
+#   [16] Python 3 Documentation, Data Structures (списки, словари,
+#       множества, генераторы и включения):
+#       https://docs.python.org/3/tutorial/datastructures.html
+#   [17] Python 3 Documentation, Regular Expression HOWTO (re.match,
+#       re.finditer, re.fullmatch на практике):
+#       https://docs.python.org/3/howto/regex.html
 #
 # Правило вывода [1], [6]:   {A', A ~> B} |~ {B'}
 #     B'(y) = sup_x ( A'(x) /~\ (A(x) ~> B(y)) )
